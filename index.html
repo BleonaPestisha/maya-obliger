@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Maya Oblig Levering</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #ffe4ec, #ffd6e7);
+      color: #4b4453;
+      line-height: 1.6;
+    }
+
+    header {
+      text-align: center;
+      padding: 90px 20px 70px;
+      background: linear-gradient(135deg, #f8bfd4, #f4c7ff);
+      border-bottom: 1px solid rgba(255,255,255,0.08);
+    }
+
+    header h1 {
+      font-size: 3.5rem;
+      margin-bottom: 15px;
+      font-weight: 700;
+      letter-spacing: 1px;
+    }
+
+    header p {
+      font-size: 1.2rem;
+      color: #6d5c75;
+    }
+
+    main {
+      max-width: 1400px;
+      margin: 50px auto;
+      padding: 0 25px;
+    }
+
+    section {
+      background: rgba(255,255,255,0.65);
+      border-radius: 28px;
+      padding: 40px;
+      margin-bottom: 45px;
+      box-shadow: 0 15px 40px rgba(0,0,0,0.35);
+      border: 1px solid rgba(255,255,255,0.05);
+    }
+
+    section h2 {
+      font-size: 2.4rem;
+      margin-bottom: 12px;
+      color: #5b4965;
+    }
+
+    .description {
+      margin-bottom: 25px;
+      color: #6d5c75;
+      font-size: 1.05rem;
+    }
+
+    .button {
+      display: inline-block;
+      margin-bottom: 35px;
+      padding: 14px 26px;
+      background: linear-gradient(135deg, #c8a2ff, #d8b4fe);
+      color: #4b4453;
+      text-decoration: none;
+      border-radius: 14px;
+      font-weight: 600;
+      font-size: 1rem;
+      transition: all 0.25s ease;
+      box-shadow: 0 8px 20px rgba(200,162,255,0.4);
+    }
+
+    .button:hover {
+      transform: translateY(-3px) scale(1.02);
+      box-shadow: 0 12px 25px rgba(200,162,255,0.55);
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+      gap: 25px;
+    }
+
+    .gallery img {
+      width: 100%;
+      height: 340px;
+      object-fit: cover;
+      border-radius: 20px;
+      border: 1px solid rgba(255,255,255,0.08);
+      background: #1e293b;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+    }
+
+    .gallery img:hover {
+      transform: scale(1.02);
+      box-shadow: 0 15px 35px rgba(0,0,0,0.45);
+    }
+
+    footer {
+      text-align: center;
+      padding: 45px 20px;
+      color: #94a3b8;
+      font-size: 0.95rem;
+    }
+
+    @media (max-width: 768px) {
+      header h1 {
+        font-size: 2.4rem;
+      }
+
+      section {
+        padding: 25px;
+      }
+
+      .gallery {
+        grid-template-columns: 1fr;
+      }
+
+      .gallery img {
+        height: auto;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Maya Obliger</h1>
+    <p>Samlet levering med Maya-filer og renderbilder</p>
+    <p>Bleona Rukiqi 2026</p>
+  </header>
+
+  <main>
+    <section>
+      <h2>Oblig 3</h2>
+      <p class="description">Her finner du Maya-filen og renderbilder for Oblig 3.</p>
+      <a class="button" href="https://drive.google.com/file/d/1yDE_Kzqh0JTyMnwSvToICuBGN1X6gR0-/view?usp=sharing" target="_blank">Åpne Maya-fil for Oblig 3</a>
+
+      <div class="gallery">
+        <img src="bilde1.jpg" alt="Renderbilde 1 fra Oblig 3" />
+        <img src="bilde2.jpg" alt="Renderbilde 2 fra Oblig 3" />
+        <img src="bilde3.jpg" alt="Renderbilde 3 fra Oblig 3" />
+        <img src="bilde4.jpg" alt="Renderbilde 4 fra Oblig 3" />
+      </div>
+    </section>
+
+    <section>
+      <h2>Oblig 2</h2>
+      <p class="description">Her finner du Maya-filen og renderbilder for Oblig 2.</p>
+      <a class="button" href="https://drive.google.com/file/d/1apxbXMV_vAxahHCRvrepcntcNKco0lL2/view?usp=sharing" target="_blank">Åpne Maya-fil for Oblig 2</a>
+
+      <div class="gallery">
+        <img src="oblig1.jpg" alt="Renderbilde 1 fra Oblig 2" />
+        <img src="oblig2.jpg" alt="Renderbilde 2 fra Oblig 2" />
+        <img src="oblig3.jpg" alt="Renderbilde 3 fra Oblig 2" />
+        <img src="oblig4.jpg" alt="Renderbilde 4 fra Oblig 2" />
+        <img src="oblig5.jpg" alt="Renderbilde 5 fra Oblig 2" />
+        <img src="oblig6.jpg" alt="Renderbilde 6 fra Oblig 2" />
+        <img src="oblig7.pg.jpg" alt="Renderbilde 7 fra Oblig 2" />
+      </div>
+    </section>
+
+    <section>
+      <h2>Oblig 1</h2>
+      <p class="description">Her finner du Maya-filen og renderbilder for Oblig 1.</p>
+      <a class="button" href="https://drive.google.com/file/d/17SNMuCKZBkhsxl0b_G5hXj9skpu1ZJoo/view?usp=sharing" target="_blank">Åpne Maya-fil for Oblig 1</a>
+
+      <div class="gallery">
+        <img src="BILDE1.png" alt="Renderbilde 1 fra Oblig 1" />
+        <img src="BILDE2.png" alt="Renderbilde 2 fra Oblig 1" />
+        <img src="BILDE3.png" alt="Renderbilde 3 fra Oblig 1" />
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Laget for innlevering i Maya-faget</p>
+  </footer>
+</body>
+</html>
